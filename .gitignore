@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# KaamSathi additions
+.neon
+.claude/
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.DS_Store
